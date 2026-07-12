@@ -1,0 +1,16 @@
+➜  Desktop     
+mkdir -p camp/projects/week1
+mkdir -p camp/notes
+touch camp/projects/week1/hello.txt
+echo "hello camp" > camp/projects/week1/hello.txt
+ls -R camp
+notes    projects
+
+camp/notes:
+
+camp/projects:
+week1
+
+camp/projects/week1:
+hello.txt
+➜  Desktop 
